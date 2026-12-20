@@ -1,4 +1,4 @@
-/* Budget alert — a cumulative-cost guard rail.
+﻿/* Budget alert — a cumulative-cost guard rail.
    Budget lives in localStorage; the banner is injected into the Overview page
    and re-evaluated on every stats:updated event. */
 
@@ -12,8 +12,8 @@ const L = {
     bad: "请输入有效数字",
     setToast: "预算警戒线已设为 ${v}",
     clearToast: "预算警戒线已清除",
-    near: "接近预算警戒线：已用 ${cur} / ${max}",
-    over: "已超出预算警戒线：已用 ${cur} / ${max}",
+    near: "接近预算警戒线：已用 {cur} / {max}",
+    over: "已超出预算警戒线：已用 {cur} / {max}",
   },
   "zh-HK": {
     label: "預算警戒線", unset: "未設定", set: "設定", clear: "清除",
@@ -21,8 +21,8 @@ const L = {
     bad: "請輸入有效數字",
     setToast: "預算警戒線已設為 ${v}",
     clearToast: "預算警戒線已清除",
-    near: "接近預算警戒線：已用 ${cur} / ${max}",
-    over: "已超出預算警戒線：已用 ${cur} / ${max}",
+    near: "接近預算警戒線：已用 {cur} / {max}",
+    over: "已超出預算警戒線：已用 {cur} / {max}",
   },
   "en": {
     label: "Budget alert", unset: "Not set", set: "Set", clear: "Clear",
@@ -30,8 +30,8 @@ const L = {
     bad: "Please enter a valid number",
     setToast: "Budget alert set to $${v}",
     clearToast: "Budget alert cleared",
-    near: "Near budget: $${cur} of $${max}",
-    over: "Over budget: $${cur} of $${max}",
+    near: "Near budget: {cur} of {max}",
+    over: "Over budget: {cur} of {max}",
   },
 };
 
@@ -46,7 +46,7 @@ let offLang = null;
 
 function t(key, vars) {
   const s = (L[otd.lang] || L["zh-CN"])[key] || key;
-  return vars ? s.replace(/\$\{(\w+)\}/g, (_, n) => (vars[n] != null ? vars[n] : "")) : s;
+  return vars ? s.replace(/\{(\w+)\}/g, (_, n) => (vars[n] != null ? vars[n] : "")) : s;
 }
 
 function readBudget() {

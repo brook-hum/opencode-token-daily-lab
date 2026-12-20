@@ -4,7 +4,6 @@
 
 const REMOTE_SOURCES = [
   "https://raw.githubusercontent.com/brook-hum/opencode-token-daily/main/data/model-prices.json",
-  "https://gitee.com/brook-hum/opencode-token-daily/raw/main/data/model-prices.json",
 ];
 const CACHE_KEY = "octd-model-prices";
 

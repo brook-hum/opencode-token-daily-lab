@@ -10,7 +10,7 @@ $out = Join-Path $root "dist-lab"
 New-Item -ItemType Directory -Force -Path $out | Out-Null
 
 # stage into a temp dir so only plugin files are archived (no package.json etc.)
-$stage = Join-Path $env:TEMP "octd-lab-stage"
+$stage = Join-Path $root ".lab-stage"
 if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
 New-Item -ItemType Directory -Force -Path $stage | Out-Null
 
