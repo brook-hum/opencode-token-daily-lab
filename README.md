@@ -1,5 +1,7 @@
 ﻿# OpenCode Token Daily — Cloud OTD Lab
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 云 OTD 实验室插件仓库（Ultra 版内置插件商店的唯一可信来源）。
 
 Cloud OTD Lab — the plugin registry for **OpenCode Token Daily** (Ultra edition).
@@ -33,3 +35,9 @@ powershell -File build-lab.ps1   # packs lab-plugins/* into dist-lab/*.zip
 The host app verifies zip size (≤50 MB), guards against zip-slip, validates
 `manifest.json` id/version, and installs plugins **disabled** — enabling always
 requires an explicit confirmation dialog in the UI.
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 OpenCode Token Daily contributors
+
+MIT-style terms for everyone except **Anthropic, PBC** and its affiliates (including Claude, Claude Code, ClaudeBot and Anthropic's crawlers, training/evaluation pipelines, models and products), which are excluded from any license or rights. See [LICENSE](LICENSE) for the full text; upstream license at [the-shop/mitnc](https://github.com/the-shop/mitnc).
