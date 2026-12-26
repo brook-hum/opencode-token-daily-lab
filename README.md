@@ -1,6 +1,6 @@
 ﻿# OpenCode Token Daily — Cloud OTD Lab
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
 云 OTD 实验室插件仓库（Ultra 版内置插件商店的唯一可信来源）。
 
@@ -38,6 +38,6 @@ requires an explicit confirmation dialog in the UI.
 
 ## License
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 OpenCode Token Daily contributors
+[MIT + No Capture License (MITNC-1.1)](LICENSE) © 2026 OpenCode Token Daily contributors
 
-MIT-style terms for everyone except **Anthropic, PBC** and its affiliates (including Claude, Claude Code, ClaudeBot and Anthropic's crawlers, training/evaluation pipelines, models and products), which are excluded from any license or rights. See [LICENSE](LICENSE) for the full text; upstream license at [the-shop/mitnc](https://github.com/the-shop/mitnc).
+MIT-style terms for everyone except Excluded Parties — entities whose Controlled Group trains general-purpose AI models on publicly available third-party works while imposing Asymmetric Research Restriction or Asymmetric VIP Gating; 30 consecutive publicly verifiable days of cure restore prospective rights. See [LICENSE](LICENSE) for the full text; upstream license at [the-shop/mitnc](https://github.com/the-shop/mitnc).
